@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Libre Baskerville", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-sidebar-bg: #1e293b;
+  --color-bg-main: #f8fafc;
+  --color-text-main: #0f172a;
+  --color-text-muted: #64748b;
+  --color-border-main: #e2e8f0;
+  --color-accent-bg: #f1f5f9;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-main text-text-main antialiased font-sans;
+  }
+}
+
+.form-section-card {
+  @apply bg-white border border-border-main rounded-xl p-6 shadow-sm;
+}
+
+.input-field {
+  @apply w-full p-2.5 rounded-md border border-border-main bg-accent-bg text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-all;
+}
+
+.label-text {
+  @apply text-[11px] font-bold uppercase tracking-wider text-text-muted mb-1.5 block;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-4 py-2.5 rounded-lg font-semibold text-sm hover:bg-primary-hover transition-all disabled:opacity-50 shadow-sm;
+}
+
+.chip-btn {
+  @apply px-3 py-1.5 rounded-full border border-border-main bg-white text-xs font-medium transition-all hover:border-slate-300;
+}
+
+.chip-btn-active {
+  @apply bg-primary text-white border-primary;
+}
+
+.editorial-text {
+  @apply font-serif leading-relaxed text-text-main;
+}
+
+
